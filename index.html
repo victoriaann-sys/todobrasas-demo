@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Todo Brasas Devoto</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:Poppins;
+background:#1b0d0d;
+color:white;
+scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+width:100%;
+background:black;
+display:flex;
+justify-content:space-between;
+padding:20px 60px;
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+}
+
+nav a:hover{
+color:#d4af37;
+}
+
+/* HERO */
+
+header{
+height:100vh;
+background:url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092") center/cover;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+header h1{
+font-family:Playfair Display;
+font-size:70px;
+margin:0;
+}
+
+header p{
+color:#d4af37;
+font-size:22px;
+}
+
+.btn{
+background:#8B0000;
+padding:15px 35px;
+margin-top:20px;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+
+.btn:hover{
+background:#b30000;
+}
+
+/* SECCIONES */
+
+section{
+padding:80px 10%;
+}
+
+h2{
+font-family:Playfair Display;
+text-align:center;
+margin-bottom:40px;
+}
+
+/* GALERIA */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:10px;
+}
+
+/* CONTACTO */
+
+.contact{
+text-align:center;
+}
+
+iframe{
+width:100%;
+height:400px;
+border:0;
+margin-top:30px;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+
+footer{
+background:black;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div><b>Todo Brasas Devoto</b></div>
+<div>
+<a href="#inicio">Inicio</a>
+<a href="#menu">Carta</a>
+<a href="#galeria">Galería</a>
+<a href="#contacto">Contacto</a>
+</div>
+</nav>
+
+<header id="inicio">
+<h1>Todo Brasas Devoto</h1>
+<p>Bodegón Argentino Premium</p>
+
+<a class="btn"
+href="https://menu.fu.do/todobrasasdevoto/qr-menu"
+target="_blank">
+Ver Carta Completa
+</a>
+</header>
+
+<section id="menu">
+<h2>Nuestra Carta</h2>
+
+<p style="text-align:center;font-size:18px">
+Descubrí todos nuestros platos, parrilla, pastas y especialidades.
+</p>
+
+<div style="text-align:center">
+<a class="btn"
+href="https://menu.fu.do/todobrasasdevoto/qr-menu"
+target="_blank">
+Abrir Menú Online
+</a>
+</div>
+
+</section>
+
+<section id="galeria">
+<h2>Galería</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1558030006-450675393462">
+<img src="https://images.unsplash.com/photo-1600891964092-4316c288032e">
+<img src="https://images.unsplash.com/photo-1544025162-d76694265947">
+<img src="https://images.unsplash.com/photo-1514517220017-8ce97a34a7b6">
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+<img src="https://images.unsplash.com/photo-1555992336-03a23c7b20ee">
+
+</div>
+</section>
+
+<section id="contacto" class="contact">
+
+<h2>Contacto</h2>
+
+<p><b>Teléfono:</b> 011 5630-4488</p>
+<p><b>Ubicación:</b> Devoto, Buenos Aires</p>
+
+<a class="btn"
+href="https://wa.me/541156304488"
+target="_blank">
+Reservar por WhatsApp
+</a>
+
+<iframe
+src="https://maps.google.com/maps?q=-34.6114608,-58.5205775&z=15&output=embed">
+</iframe>
+
+</section>
+
+<a class="whatsapp"
+href="https://wa.me/541156304488"
+target="_blank">
+WhatsApp
+</a>
+
+<footer>
+© Todo Brasas Devoto
+</footer>
+
+</body>
+</html>
